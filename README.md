@@ -1,12 +1,17 @@
 # ⚠️ This is a Work-in-progress (WIP)
 
 
-- Use: [Waterfox](<https://www.waterfox.com/>) with [Black (Theme](<https://addons.mozilla.org/en-GB/firefox/addon/2black/>)
+- Use: [Waterfox](<https://www.waterfox.com/>) with [Black (Theme)](<https://addons.mozilla.org/en-GB/firefox/addon/2black/>)
 - Reason: Offers many features that my theme offered + many more.
+
+**Notes**:
+- [Violentmonkey](<https://addons.mozilla.org/en-GB/firefox/addon/violentmonkey/>) > TamperMonkey
+- Go through EVERY setting as it'll be worth it
+- Use the built in blocker if you want OR the godsend: [uBlock Origin](<https://addons.mozilla.org/en-GB/firefox/addon/ublock-origin/>)
 
 
 <details>
-  <summary align="center">OLD</summary>
+  <summary align="center">🚫 OLD 🚫</summary>
   <br>
 
 
