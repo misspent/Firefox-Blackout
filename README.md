@@ -1,8 +1,8 @@
 # ⚠️ This is a Work-in-progress (WIP)
 
 
-Use: [Waterfox](<https://www.waterfox.com/>) with [Black (Theme](<https://addons.mozilla.org/en-GB/firefox/addon/2black/>)
-Reason: Offers many feature that my theme offered + many more.
+- Use: [Waterfox](<https://www.waterfox.com/>) with [Black (Theme](<https://addons.mozilla.org/en-GB/firefox/addon/2black/>)
+- Reason: Offers many features that my theme offered + many more.
 
 
 <details>
