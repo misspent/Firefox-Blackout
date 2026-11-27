@@ -2,6 +2,16 @@
 
 
 
+
+
+<details>
+  <summary align="center">OLD</summary>
+  <br>
+
+
+
+
+
 ## 📌 Important
 
 - Mainly for **English** language
@@ -289,6 +299,9 @@ user.js overides: [Common Overides](https://github.com/yokoffing/Betterfox/wiki/
 ### 🚦 Support
 
 **Check Version of browser you're using**: Search: `about:support`  
+
+
+</details>
 
 
 
